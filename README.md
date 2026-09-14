@@ -1,16 +1,21 @@
-## Hi there 👋
+# Shubham Yadav
 
-<!--
-**shubham-d-yadav/shubham-d-yadav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering | Java | Data Structures & Algorithms | AI/ML
 
-Here are some ideas to get you started:
+CSE (AI/ML) student focused on building strong software engineering fundamentals and turning real-world problems into practical software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My current work centers on **Java, Data Structures & Algorithms, Object-Oriented Programming, and core Computer Science**, alongside hands-on exploration of **AI/ML and software development**.
+
+I approach projects from the problem first-understanding requirements, designing a solution, implementing it cleanly, testing edge cases, and continuously improving the result.
+
+**Interested in:** Software Engineering · AI/ML · Scalable Systems · Open Source
+
+## Technical Skills
+
+**Languages:** Java · Python
+
+**Core CS:** Data Structures & Algorithms · Object-Oriented Programming · Computer Science Fundamentals
+
+**AI/ML:** Machine Learning · AI/ML Fundamentals
+
+**Tools:** Git · GitHub · VS Code
