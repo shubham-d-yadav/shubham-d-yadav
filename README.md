@@ -35,27 +35,5 @@
 ## Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shubham-d-yadav">
-    <img src="assets/social/linkedin.svg" alt="LinkedIn - Shubham Yadav" width="32" height="32" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/shubham-d-yadav">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/social/github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/social/github-light.svg" />
-      <img src="assets/social/github-light.svg" alt="GitHub - shubham-d-yadav" width="32" height="32" />
-    </picture>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/ShubhamTechX">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/social/x-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/social/x-light.svg" />
-      <img src="assets/social/x-light.svg" alt="X (Twitter) - @ShubhamTechX" width="32" height="32" />
-    </picture>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shubhamdyadav2008@gmail.com">
-    <img src="assets/social/gmail.svg" alt="Email - shubhamdyadav2008@gmail.com" width="32" height="32" />
-  </a>
+  <a href="https://www.linkedin.com/in/shubham-d-yadav"><img src="assets/social/linkedin.svg" alt="LinkedIn - Shubham Yadav" width="32" height="32" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/shubham-d-yadav"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/social/github-light.svg" /><img src="assets/social/github-light.svg" alt="GitHub - shubham-d-yadav" width="32" height="32" /></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/ShubhamTechX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/social/x-light.svg" /><img src="assets/social/x-light.svg" alt="X (Twitter) - @ShubhamTechX" width="32" height="32" /></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shubhamdyadav2008@gmail.com"><img src="assets/social/gmail.svg" alt="Email - shubhamdyadav2008@gmail.com" width="32" height="32" /></a>
 </p>
