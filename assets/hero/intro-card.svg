@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="450" viewBox="0 0 896 450" role="img" aria-labelledby="card-title card-desc">
+  <title id="card-title">Shubham Yadav - Full-Stack Developer | Software Engineering | AI/ML</title>
+  <desc id="card-desc">Shubham Yadav. Full-Stack Developer | Software Engineering | AI/ML. I'm a Computer Engineering student specializing in AI &amp; ML, interested in building software that solves real problems through thoughtful engineering. I build end-to-end applications, working across frontend interfaces, backend architecture, APIs, and database integration. I'm particularly interested in how different components come together to form reliable, maintainable software. Beyond development, I enjoy exploring technical challenges, strengthening my computer science fundamentals, and applying what I learn through hands-on projects.</desc>
+
+  <defs>
+    <!-- Light-Blue Surface Theme -->
+    <linearGradient id="surfaceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FCFF"/>
+      <stop offset="52%" stop-color="#EAF4FF"/>
+      <stop offset="100%" stop-color="#DCEEFF"/>
+    </linearGradient>
+
+    <radialGradient id="skyAura" cx="90%" cy="14%" r="52%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#BAE6FD" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#EAF4FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="bottomAura" cx="84%" cy="92%" r="38%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#EAF4FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="macHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EBF5FF"/>
+      <stop offset="100%" stop-color="#DCEEFF"/>
+    </linearGradient>
+
+    <!-- Line 1: Sleek Left Vertical Accent Rail -->
+    <linearGradient id="thinAccent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="12%" stop-color="#0EA5E9" stop-opacity="0.85"/>
+      <stop offset="85%" stop-color="#7DD3FC" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Line 2: Thin Designer Name Underline That Fades Smoothly Light -->
+    <linearGradient id="nameLineFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.72"/>
+      <stop offset="80%" stop-color="#93C5FD" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Line 3: Refined Tapered Horizontal Divider -->
+    <linearGradient id="dividerFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.4"/>
+      <stop offset="38%" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="76%" stop-color="#93C5FD" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Frosted Pill Surface -->
+    <linearGradient id="pillGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#EBF5FF" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <!-- Subtle Dot Matrix Grid -->
+    <pattern id="techDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#60A5FA" fill-opacity="0.2"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="894" height="448" rx="14"/>
+    </clipPath>
+
+    <!-- Calm 3.0s Typewriter Reveal (resets invisibly at 0.99 after gentle fade-out) -->
+    <clipPath id="nameRevealClip">
+      <rect x="48" y="60" width="360" height="60">
+        <animate attributeName="width" calcMode="spline"
+          values="0;312;360;360;0;0"
+          keyTimes="0;0.32;0.37;0.985;0.99;1"
+          keySplines="0.25 0.1 0.25 1; 0 0 1 1; 0 0 1 1; 0 0 1 1; 0 0 1 1"
+          dur="9.5s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .hdr-path { font: 500 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #0369A1; }
+    .collab-text { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #065F46; }
+    .name { font: 700 42px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #0B2545; letter-spacing: -0.6px; }
+    .role { font: 600 21.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #0284C7; }
+    .body { font: 400 17.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #1E3A5F; }
+    .chip { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #0F3A68; }
+    @media (prefers-reduced-motion: reduce) {
+      .anim-cursor { display: none; }
+    }
+  </style>
+
+  <!-- Main Card Surface -->
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="894" height="448" fill="url(#surfaceGrad)"/>
+    <rect x="1" y="1" width="894" height="448" fill="url(#techDots)"/>
+    <rect x="1" y="1" width="894" height="448" fill="url(#skyAura)"/>
+    <rect x="1" y="1" width="894" height="448" fill="url(#bottomAura)"/>
+
+    <!-- MacBook Title Bar -->
+    <rect x="1" y="1" width="894" height="42" fill="url(#macHeader)"/>
+    <line x1="1" y1="43" x2="895" y2="43" stroke="#B6DBFF" stroke-width="1.1"/>
+
+    <!-- macOS Traffic-Light Dots -->
+    <circle cx="24" cy="22" r="5.5" fill="#FF5F56" stroke="#E0443E" stroke-width="0.6"/>
+    <circle cx="43" cy="22" r="5.5" fill="#FFBD2E" stroke="#DEA123" stroke-width="0.6"/>
+    <circle cx="62" cy="22" r="5.5" fill="#27C93F" stroke="#1AAB29" stroke-width="0.6"/>
+
+    <!-- Window Path -->
+    <text x="84" y="26.5" class="hdr-path">/ about-me</text>
+
+    <!-- Vibrant Mint-Green "Open to collaborate" Pill -->
+    <rect x="706" y="10" width="168" height="24" rx="12" fill="#ECFDF5" stroke="#34D399" stroke-width="1.15"/>
+    <circle cx="722" cy="22" r="6" fill="#10B981" fill-opacity="0.22">
+      <animate attributeName="r" values="5;7.4;5" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.35;0.1;0.35" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="722" cy="22" r="3.8" fill="#16A34A"/>
+    <text x="735" y="26" class="collab-text">Open to collaborate</text>
+  </g>
+
+  <!-- Crisp Specular Highlight + Outer Border -->
+  <rect x="2.2" y="2.2" width="891.6" height="445.6" rx="13" fill="none" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1"/>
+  <rect x="1" y="1" width="894" height="448" rx="14" fill="none" stroke="#78C2FA" stroke-width="1.5"/>
+
+  <!-- Line 1: Clean Tapered Left Vertical Designer Rail -->
+  <rect x="30" y="66" width="1.5" height="320" rx="0.75" fill="url(#thinAccent)"/>
+
+  <!-- Smooth Calmly Revealed Name (Gentle Fade-Out Before Loop Reset) -->
+  <text x="48" y="102" class="name" clip-path="url(#nameRevealClip)">Shubham Yadav
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.92;0.975;0.992;1" dur="9.5s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Sleek Cursor Gliding Smoothly Ahead of Reveal Edge -->
+  <rect class="anim-cursor" x="50" y="67" width="2.2" height="39" rx="1.1" fill="#0EA5E9">
+    <animate attributeName="x" calcMode="spline"
+      values="50;362;362;50;50"
+      keyTimes="0;0.32;0.985;0.99;1"
+      keySplines="0.25 0.1 0.25 1; 0 0 1 1; 0 0 1 1; 0 0 1 1"
+      dur="9.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity"
+      values="0.95;0.95;0;0"
+      keyTimes="0;0.33;0.40;1"
+      dur="9.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Line 2: Thin Seamless Underline Sweeping Smoothly & Fading Gently Light -->
+  <rect x="48" y="114" width="336" height="1.8" rx="0.9" fill="url(#nameLineFade)">
+    <animate attributeName="width" calcMode="spline"
+      values="0;336;336;0;0"
+      keyTimes="0.04;0.36;0.985;0.99;1"
+      keySplines="0.22 1 0.36 1; 0 0 1 1; 0 0 1 1; 0 0 1 1"
+      dur="9.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.92;0.975;0.992;1" dur="9.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Exact Headline -->
+  <text x="48" y="153" class="role">Full-Stack Developer | Software Engineering | AI/ML</text>
+
+  <!-- Line 3: Refined Tapered Horizontal Divider -->
+  <rect x="48" y="171" width="796" height="1.3" rx="0.65" fill="url(#dividerFade)"/>
+
+  <!-- Exact 3 Paragraphs -->
+  <text x="48" y="203" class="body">I&apos;m a Computer Engineering student specializing in AI &amp; ML, interested in building software that</text>
+  <text x="48" y="229" class="body">solves real problems through thoughtful engineering.</text>
+
+  <text x="48" y="265" class="body">I build end-to-end applications, working across frontend interfaces, backend architecture, APIs, and</text>
+  <text x="48" y="291" class="body">database integration. I&apos;m particularly interested in how different components come together to form</text>
+  <text x="48" y="317" class="body">reliable, maintainable software.</text>
+
+  <text x="48" y="353" class="body">Beyond development, I enjoy exploring technical challenges, strengthening my computer science</text>
+  <text x="48" y="379" class="body">fundamentals, and applying what I learn through hands-on projects.</text>
+
+  <!-- Clean Calibrated Frosted Bottom Pills -->
+  <g transform="translate(48, 401)">
+    <rect x="0" y="0" width="160" height="28" rx="14" fill="url(#pillGlass)" stroke="#93C5FD" stroke-width="1"/>
+    <circle cx="15" cy="14" r="3" fill="#0284C7"/>
+    <text x="26" y="18.2" class="chip">End-to-End Full-Stack</text>
+
+    <rect x="172" y="0" width="174" height="28" rx="14" fill="url(#pillGlass)" stroke="#93C5FD" stroke-width="1"/>
+    <circle cx="187" cy="14" r="3" fill="#0EA5E9"/>
+    <text x="198" y="18.2" class="chip">Scalable Backend &amp; APIs</text>
+
+    <rect x="358" y="0" width="132" height="28" rx="14" fill="url(#pillGlass)" stroke="#93C5FD" stroke-width="1"/>
+    <circle cx="373" cy="14" r="3" fill="#38BDF8"/>
+    <text x="384" y="18.2" class="chip">Applied AI &amp; ML</text>
+  </g>
+</svg>
