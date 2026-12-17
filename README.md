@@ -4,32 +4,32 @@
 
 #### Languages
 <p>
-  <img src="assets/icons/python.svg" alt="Python" height="32" /> <img src="assets/icons/java.svg" alt="Java" height="32" /> <img src="assets/icons/javascript.svg" alt="JavaScript" height="32" /> <img src="assets/icons/typescript.svg" alt="TypeScript" height="32" /> <img src="assets/icons/sql.svg" alt="SQL" height="32" />
+  <img src="assets/icons/python.svg" alt="Python" height="36" /> <img src="assets/icons/java.svg" alt="Java" height="36" /> <img src="assets/icons/javascript.svg" alt="JavaScript" height="36" /> <img src="assets/icons/typescript.svg" alt="TypeScript" height="36" /> <img src="assets/icons/sql.svg" alt="SQL" height="36" />
 </p>
 
 #### Frontend
 <p>
-  <img src="assets/icons/html5.svg" alt="HTML5" height="32" /> <img src="assets/icons/css3.svg" alt="CSS3" height="32" /> <img src="assets/icons/react.svg" alt="React" height="32" /> <img src="assets/icons/nextjs.svg" alt="Next.js" height="32" /> <img src="assets/icons/tailwindcss.svg" alt="Tailwind CSS" height="32" />
+  <img src="assets/icons/html5.svg" alt="HTML5" height="36" /> <img src="assets/icons/css3.svg" alt="CSS3" height="36" /> <img src="assets/icons/react.svg" alt="React" height="36" /> <img src="assets/icons/nextjs.svg" alt="Next.js" height="36" /> <img src="assets/icons/tailwindcss.svg" alt="Tailwind CSS" height="36" />
 </p>
 
 #### Backend
 <p>
-  <img src="assets/icons/fastapi.svg" alt="FastAPI" height="32" /> <img src="assets/icons/restapis.svg" alt="REST APIs" height="32" /> <img src="assets/icons/sqlalchemy.svg" alt="SQLAlchemy" height="32" /> <img src="assets/icons/pydantic.svg" alt="Pydantic" height="32" />
+  <img src="assets/icons/fastapi.svg" alt="FastAPI" height="36" /> <img src="assets/icons/restapis.svg" alt="REST APIs" height="36" /> <img src="assets/icons/sqlalchemy.svg" alt="SQLAlchemy" height="36" /> <img src="assets/icons/pydantic.svg" alt="Pydantic" height="36" />
 </p>
 
 #### Database
 <p>
-  <img src="assets/icons/postgresql.svg" alt="PostgreSQL" height="32" /> <img src="assets/icons/mysql.svg" alt="MySQL" height="32" /> <img src="assets/icons/redis.svg" alt="Redis" height="32" />
+  <img src="assets/icons/postgresql.svg" alt="PostgreSQL" height="36" /> <img src="assets/icons/mysql.svg" alt="MySQL" height="36" /> <img src="assets/icons/redis.svg" alt="Redis" height="36" />
 </p>
 
 #### AI/ML
 <p>
-  <img src="assets/icons/numpy.svg" alt="NumPy" height="32" /> <img src="assets/icons/pandas.svg" alt="Pandas" height="32" /> <img src="assets/icons/scikitlearn.svg" alt="Scikit-learn" height="32" /> <img src="assets/icons/pytorch.svg" alt="PyTorch" height="32" /> <img src="assets/icons/huggingface.svg" alt="Hugging Face" height="32" />
+  <img src="assets/icons/numpy.svg" alt="NumPy" height="36" /> <img src="assets/icons/pandas.svg" alt="Pandas" height="36" /> <img src="assets/icons/scikitlearn.svg" alt="Scikit-learn" height="36" /> <img src="assets/icons/pytorch.svg" alt="PyTorch" height="36" /> <img src="assets/icons/huggingface.svg" alt="Hugging Face" height="36" />
 </p>
 
 #### Tools &amp; DevOps
 <p>
-  <img src="assets/icons/git.svg" alt="Git" height="32" /> <img src="assets/icons/github.svg" alt="GitHub" height="32" /> <img src="assets/icons/docker.svg" alt="Docker" height="32" /> <img src="assets/icons/githubactions.svg" alt="GitHub Actions" height="32" /> <img src="assets/icons/aws.svg" alt="AWS" height="32" /> <img src="assets/icons/postman.svg" alt="Postman" height="32" />
+  <img src="assets/icons/git.svg" alt="Git" height="36" /> <img src="assets/icons/github.svg" alt="GitHub" height="36" /> <img src="assets/icons/docker.svg" alt="Docker" height="36" /> <img src="assets/icons/githubactions.svg" alt="GitHub Actions" height="36" /> <img src="assets/icons/aws.svg" alt="AWS" height="36" /> <img src="assets/icons/postman.svg" alt="Postman" height="36" />
 </p>
 
 ## Let's Connect
